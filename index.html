@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="title">Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')" class="active">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('animals')">Animals</button>
+    <button onclick="filterImages('architecture')">Architecture</button>
+  </div>
+
+  <!-- Gallery Container -->
+  <div class="gallery">
+    <div class="image nature"><img src="https://picsum.photos/400/300?random=1" alt="Nature 1"></div>
+    <div class="image animals"><img src="https://picsum.photos/400/300?random=2" alt="Animals 1"></div>
+    <div class="image architecture"><img src="https://picsum.photos/400/300?random=3" alt="Architecture 1"></div>
+    <div class="image nature"><img src="https://picsum.photos/400/300?random=4" alt="Nature 2"></div>
+    <div class="image animals"><img src="https://picsum.photos/400/300?random=5" alt="Animals 2"></div>
+    <div class="image architecture"><img src="https://picsum.photos/400/300?random=6" alt="Architecture 2"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img id="lightbox-img" src="" alt="Enlarged Image">
+    <div class="nav">
+      <button onclick="prevImage()">&#10094;</button>
+      <button onclick="nextImage()">&#10095;</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
